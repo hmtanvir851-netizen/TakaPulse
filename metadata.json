@@ -1,0 +1,8 @@
+{
+  "name": "TakaPulse",
+  "description": "Smart Money Manager with AI Voice & Text input, multi-asset tracking, budget warnings, debt/loan khata, 15+ languages, and 30+ global currencies.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
